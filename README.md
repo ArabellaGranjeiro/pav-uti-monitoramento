@@ -80,13 +80,12 @@ A primeira versão foi avaliada pelo professor, e a revisão trouxe aprendizados
 
 Este projeto foi desenvolvido em conjunto pelo Grupo 1 (veja a seção "Equipe"). A pergunta, a análise dos dados, o storytelling, a proposta de implementação e a revisão após o feedback do professor são trabalho coletivo de todo o grupo.
 
-### Meu destaque individual: o dashboard
+### Meu destaque individual: o dataset
 
-Fui responsável pelo painel interativo:
+Fui responsável por apoiar a criação de dataset fictício:
 
-- **Concepção:** defini o que o painel precisava responder para cada perfil (enfermagem, coordenação, equipe médica e controle de infecção) e quais indicadores, metas e alertas ele deveria mostrar.
-- **Desenvolvimento:** conduzi a construção do protótipo interativo, feito com apoio de IA (Claude) a partir das decisões do grupo.
-- **Revisão após o feedback:** ajustei o painel para deixá-lo mais legível no celular e mais fiel aos dados: alertas com situação, separação entre evento e tendência, comparação com a UTI controle nos cartões e aviso de que a atualização é simulada.
+- **Apoiar análise de dados** -  apoiar construção de indicadores, cálculos e interpretações a partir de dados criados para fins didáticos;
+- **Revisão após o feedback:** -  apoiar revisão de cálculos de densidade de incidências e tendências hipotéticas como a possibilidade de redução de PAV a partir de protocolos de higiene oral.
 
 ## Ferramentas
 
